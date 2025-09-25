@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        .navigation ul {
+            list-style-type: none;
+            display: flex;
+            gap: 20px;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: #ccc;
+        }
+
+        .header {
+            padding: 20px;
+            background-color: #aaa;
+            text-align: center;
+        }
+
+        .intro {
+            padding: 20px;
+            background-color: #bbb;
+            text-align: center;
+        }
+
+        .main-content {
+            display: flex;
+            flex: 1;
+            background-color: #eee;
+        }
+
+        .background-side {
+            width: 10%;
+            background-color: #ddd;
+        }
+
+        .boxes {
+            display: flex;
+            flex: 1;
+            padding: 20px;
+            gap: 20px;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .box {
+            flex: 1;
+            background-color: #999;
+            height: 700px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .footer {
+            padding: 10px 20px;
+            background-color: #ccc;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <div class="logo">Logo</div>
+            <div class="navigation">
+                <ul style="list-style-type: none;">
+                   <li>Home</li> 
+                    <li>About Us </li>
+                    <li>Contact Us</li>
+                    <li>Product</li>
+                    <li>Login</li>
+                </ul>
+
+            </div>
+        </div>
+
+        <div class="header">Header / Banner</div>
+
+        <div class="intro">Intro Text Area</div>
+
+        <div class="main-content">
+            <div class="background-side">Background</div>
+            <div class="boxes">
+                <div class="box">Box 1</div>
+                <div class="box">Box 2</div>
+                <div class="box">Box 3</div>
+            </div>
+            <div class="background-side">Background</div>
+        </div>
+
+        <div class="footer">Footer</div>
+    </div>
+</body>
+</html>

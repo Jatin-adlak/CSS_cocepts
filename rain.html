@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    body {
+      margin: 0;
+      font-family: Verdana, sans-serif;
+      background: #f2f2f2;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #4d3b3b;
+      color: #fff;
+      padding: 15px 30px;
+    }
+
+    header .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    header nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    header nav ul li {
+      margin-left: 20px;
+    }
+
+    header nav ul li a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 20px;
+      justify-content: center;
+    }
+
+    .grid div {
+      flex: 1 1 calc(25% - 12px);
+      min-width: 150px;
+      background: #ccc;
+      height: 150px;
+      border-radius: 8px;
+      transition: border 0.3s ease;
+    }
+
+    .boxes {
+      display: flex;
+      justify-content: space-evenly;
+      padding: 20px;
+    }
+
+    .boxes div {
+      flex: 1;
+      margin: 0 10px;
+      background: #aaa;
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: border 0.3s ease;
+    }
+
+    .grid div:hover,
+    .boxes div:hover {
+      border: 3px solid transparent;
+      border-image: conic-gradient(red, orange, yellow, green, blue, indigo, violet, red) 1;
+    }
+
+    footer {
+      text-align: center;
+      background: #685757;
+      color: #fff;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Logo</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="grid">
+    <div></div> <div></div> <div></div> <div></div>
+    <div></div> <div></div> <div></div> <div></div>
+    <div></div> <div></div> <div></div> <div></div>
+    <div></div> <div></div> <div></div> <div></div>
+  </section>
+
+  <section class="boxes">
+    <div>Box 1</div>
+    <div>Box 2</div>
+    <div>Box 3</div>
+  </section>
+
+  <footer>
+    Footer
+  </footer>
+</body>
+</html>
